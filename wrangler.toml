@@ -1,0 +1,8 @@
+name = "jobteens-api"
+main = "src/index.js"
+compatibility_date = "2024-11-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "jobteens-db"
+database_id = "8c6a8fb6-448a-4659-80df-e1f0104ed3c4"
